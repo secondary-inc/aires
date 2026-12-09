@@ -5,6 +5,14 @@ description: Install and initialize the Aires TypeScript SDK in Bun or Node.js p
 
 ## Installation
 
+On a commercial developer machine enrolled in Port, configure the private scope in the consuming project's `.npmrc`:
+
+```ini
+@aires:registry=https://npm.port.2nd.sh/
+```
+
+Pods should keep their deployment's registry mirror. Publishing requires credentials scoped to the publish hostname; do not copy credentials into project configuration.
+
 ```bash
 bun add @aires/sdk
 ```
