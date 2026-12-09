@@ -18,7 +18,7 @@
     "test": "bun test"
   },
   "publishConfig": {
-    "registry": "https://npm.zuul-crocodile.ts.net/"
+    "registry": "https://npm.port.2nd.sh/"
   },
   "author": {
     "name": "Secondary Inc."
